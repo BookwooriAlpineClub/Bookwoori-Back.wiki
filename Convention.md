@@ -1,0 +1,141 @@
+# Git Convention
+
+## Branch
+
+- `main`
+- `develop`   
+- `feat/{기능명}`    
+- `fix/{기능명}`    
+- `refactor/{기능명}`    
+
+### 예시
+`feat/login` 혹은 `feat/dm`
+
+## Commit
+
+### 커밋 형식
+```
+<tag>: <subject>
+<BLANK LINE>
+<body>
+```
+
+### tag
+- `Feat`: 새로운 기능 추가, 기존의 기능을 요구 사항에 맞추어 수정
+- `Fix`: 버그 수정
+- `Docs`: 문서 작성
+- `Style`: 코드 포맷팅, 오타 수정 등
+- `Refactor`: 코드 리팩터링 등
+- `Chore`: 빌드 및 패키지 수정 및 삭제 등
+- `Test`: 테스트 코드 추가/수정
+- `Release`: 버전 릴리즈
+- `Comment`: 주석 관련 작업
+
+### subject
+- 50자 이내 작성
+- 마침표(.) 또는 특수문자 포함 X
+- 간결하고 요점적인 서술
+
+### body
+- 추가적인 설명이 필요한 경우 작성 (Optional)
+- 구현 방법에 대한 내용은 작성 X → PR을 이용할 것
+- 무엇을 왜 변경했는지에 대한 내용을 포함
+
+### 예시
+```
+Feat: 로그인 기능 구현
+```
+```
+Feat: 회원가입 기능 수정
+
+기획 요구사항 변경에 따라
+회원가입 시 성별 정보도 같이 입력받아 저장되도록 수정
+```
+
+## Issue
+
+- 담당자 (Assignees) 명시
+- 내용에 맞는 Label 설정
+- Task list 활용
+
+### Labels
+- Feature: 기능 관련
+- Bug: 버그 관련
+- Refactoring: 코드 리팩토링 관련
+- Documentation: 문서 작성 관련
+- Deployment: 배포 관련
+- Question: 논의가 필요한 PR 관련
+
+### 예시
+<img width="619" alt="image" src="https://github.com/user-attachments/assets/f562457a-53ee-4b3a-bdce-530cfb20d8a1">
+
+## Pull Requests
+
+- 담당자 (Assignees) 명시
+- **Issue 와 연동하기**
+
+### PR 템플릿
+```
+# 🛠️ 구현 기능
+  - 구현한 (또는 구현할) 기능을 요약해 작성
+
+# ❔ 구현 방법
+  - 구현 방법 설명 또는 논의가 필요한 내용 작성 (Optional)
+
+# 💭 구현 결과
+  - Swagger 캡처 이미지 등 (Optional)
+
+# 🎯 Resolve
+  - 이슈 태그(ex: #7)
+```
+
+# Coding Convention
+java-google-style 사용 - [적용 방법](https://tychejin.tistory.com/334)
+## Naming Rules
+
+### 변수명 작성 시 정관사 또는 전치사는 최대한 생략
+```
+int countOfFollower   //(X)
+int followerCount     //(O)
+```
+
+### Boolean 변수 네이밍
+> is + 명사 : ~인가?  
+> is + 현재진행형 : ~하는 중인가?  
+> is + 형용사 : ~한 상태인가?  
+> is + 과거분사 (수동태) : ~됐는가?  
+```
+boolean isMember;
+boolean isConnecting;
+boolean isActive;
+boolean isEditable;
+boolean isDeleted;
+```
+
+> has + 명사 : ~을 가지고있는가?  
+> has + 과거분사 : (과거에 했던 동작이나 상태) 가 유지되고 있는가? 
+
+```
+hasAccount;
+hasConnected;
+```
+
+> supports : ~을 지원하는가?  
+> includes : ~을 포함하는가?  
+> shows : ~을 보여줄 것인가?  
+> allows : ~을 허용할 것인가?  
+> accepts : ~을 받아주는가?  
+> contains : ~을 포함하고 있는가?  
+```
+includesReview;
+allowsViewing;
+```
+
+## Controller
+- @Operation (io.swagger.v3.oas.annotations.Operation) 어노테이션 활용
+
+## Service 
+- 서비스 계층을 Module Service Layer와 Component Service Layer로 분리 [ref.](https://jangjjolkit.tistory.com/62) 
+
+## ERROR CODE
+## Directory Structure
