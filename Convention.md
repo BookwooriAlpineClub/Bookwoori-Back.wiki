@@ -59,6 +59,7 @@ Feat: 회원가입 기능 수정
 - Task list 활용
 
 ### Labels
+- Plan: 주차별 계획 작성
 - Feature: 기능 관련
 - Bug: 버그 관련
 - Refactoring: 코드 리팩토링 관련
