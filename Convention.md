@@ -137,6 +137,3 @@ allowsViewing;
 
 ## Service 
 - 서비스 계층을 Module Service Layer와 Component Service Layer로 분리 [ref.](https://jangjjolkit.tistory.com/62) 
-
-## ERROR CODE
-## Directory Structure
