@@ -90,6 +90,24 @@ Feat: 회원가입 기능 수정
   - 이슈 태그(ex: #7)
 ```
 
+## Code Review
+
+- 리뷰어는 **사전에 정의된 Emoji를 코멘트의 제일 앞에 붙이는 방식으로 코드를 리뷰**한다.
+- ❗ 관련 코멘트가 하나 이상 존재할 경우 Request changes 상태로 리뷰 제출
+- 본인이 남긴 코멘트에 대한 답변이 리뷰 결과에 영향을 주는 경우, 의견 보류의 의미로 Comment 상태로 리뷰 제출
+- [ref.](https://wormwlrm.github.io/2024/02/04/Code-Review-with-Emoji.html)
+
+### Emoji
+- 👍 (:thumb) - 리뷰이의 코드에 칭찬을 남기고 싶을 때 사용
+- ❗ (:exclamation) - 리뷰이의 코드에 필수적인 코드 수정을 요청할 때 사용
+- ❓ (:question) - 리뷰이의 코드에서 이해하기 어렵거나 궁금한 점이 있을 때 사용
+- 💊 (:pill) - 리뷰어가 리뷰이의 코드에서 개선된 방법을 제안하지만 그것의 반영이 필수까지는 아닐 때 사용
+- 💬 (:speech_balloon) - 리뷰어가 단순히 개인의 감상이나 의견, 여담을 남거나 공유하고 싶을 때 사용
+
+### 예시
+<img width="726" alt="image" src="https://github.com/user-attachments/assets/1a6d902a-c6f8-40a1-b2f9-8bcdaa49a3f4">
+
+
 # Coding Convention
 java-google-style 사용 - [적용 방법](https://tychejin.tistory.com/334)
 ## Naming Rules
