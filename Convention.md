@@ -149,9 +149,16 @@ hasConnected;
 includesReview;
 allowsViewing;
 ```
+## 계층 구조
+![image](https://github.com/user-attachments/assets/32ae80e0-e516-494b-a2eb-b37659bb29dc)
+
+- Controller 와 Service 계층 사이에 **Facade** 계층 추가
+> `Service` : 연관된 하나의 repository 만을 의존   
+> `Facade` : 여러 개의 Service 를 조합하여 비즈니스 로직 구성   
+> `Controller` : 연관된 하나의 Facade 만을 의존   
 
 ## Controller
 - @Operation (io.swagger.v3.oas.annotations.Operation) 어노테이션 활용
 
-## Service 
-- 서비스 계층을 Module Service Layer와 Component Service Layer로 분리 [ref.](https://jangjjolkit.tistory.com/62) 
+## DTO
+- record 클래스로 구현
