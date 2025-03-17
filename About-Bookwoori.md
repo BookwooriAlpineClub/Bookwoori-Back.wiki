@@ -1,6 +1,9 @@
 # 주요 기능
 <div align="center">
 <img src="https://github.com/user-attachments/assets/aac9db16-5b2f-48b7-9508-c67790da9072" width="400">
+<img src="" width="400">
+<img src="" width="400">
+<img src="" width="400">
 <img src="https://github.com/user-attachments/assets/aac9db16-5b2f-48b7-9508-c67790da9072" width="400">
 <img src="https://github.com/user-attachments/assets/aac9db16-5b2f-48b7-9508-c67790da9072" width="400">
 <img src="https://github.com/user-attachments/assets/aac9db16-5b2f-48b7-9508-c67790da9072" width="400">
@@ -8,7 +11,7 @@
 <img src="https://github.com/user-attachments/assets/aac9db16-5b2f-48b7-9508-c67790da9072" width="400">
 <img src="https://github.com/user-attachments/assets/aac9db16-5b2f-48b7-9508-c67790da9072" width="400">
 <img src="https://github.com/user-attachments/assets/aac9db16-5b2f-48b7-9508-c67790da9072" width="400">
-<img src="https://github.com/user-attachments/assets/aac9db16-5b2f-48b7-9508-c67790da9072" width="400">
+
 ![3](https://github.com/user-attachments/assets/14ac0024-0c5a-49a2-bac9-c6c152e47425)
 ![4](https://github.com/user-attachments/assets/cd186d09-2a99-4349-8c23-ad561f15ecfc)
 ![5](https://github.com/user-attachments/assets/2326067a-9f58-418d-a88c-bb5430f9b7e6)
